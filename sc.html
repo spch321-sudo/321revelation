@@ -590,7 +590,8 @@ html[data-dark="1"] .xzm.user{color:#0E1412}
 }
 
 /* ── 語音選擇 ── */
-.vrow{display:flex;gap:8px}
+.vrow{display:flex;gap:8px;flex-wrap:wrap}
+.vrow .vpill{min-width:calc(50% - 4px)}
 .vpill{
   flex:1;border:1px solid var(--line);background:var(--card);color:var(--ink);
   border-radius:13px;padding:11px 6px;font:inherit;cursor:pointer;text-align:center;
@@ -7074,7 +7075,7 @@ function vCourse(){
   if (R.ch === 999 || (R.ch === 99 && !meta(99))) return vSelfFinal();   /* zf0102：有真正第 99 章（篇）的卷，結業頁走 999 */
   if (!R.ch){
     setTitle('课程', false);
-    let h = `<div class="sect"><p class="eyebrow">十六讲</p><h2 class="big">一章一讲，走完全卷。</h2></div>`;
+    let h = `<div class="sect"><p class="eyebrow">二十二讲</p><h2 class="big">一章一讲，走完全卷。</h2></div>`;
     CH.forEach(c => {
       const st = stepsOf(c.n).length;
       h += `<button class="chrow" onclick="go('course',${c.n})">
@@ -11137,8 +11138,8 @@ try { GX.boot(); } catch (e) { try { console.error("GX boot", e); } catch (_) {}
 })();
 </script>
 <script src="chat321.js?v=ch1225"></script>
-<script src="assess321.js?v=zf0102"></script>
-<script src="mem321.js?v=zf0102"></script>
+<script src="assess321.js?v=r30102"></script>
+<script src="mem321.js?v=r30102"></script>
 <script src="bgm321.js?v=bg1221h-sp1222"></script>
 <script id="RATE321">/* sp1222：語速改在手機端調整（playbackRate）；設定裡一改就立刻套到播放中的元素 */
 function ttsRateSyncAll(){
